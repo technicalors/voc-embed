@@ -47,7 +47,7 @@ export const DEFAULT_ROUTE = '/tickets'
 
 export const DEFAULT_MIN_HEIGHT = 600
 
-export const IFRAME_SANDBOX = 'allow-scripts allow-same-origin allow-forms allow-popups allow-downloads'
+export const IFRAME_SANDBOX = 'allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads'
 
 /** Reduces a locale to one the portal supports, or undefined. */
 export function toVocLocale(locale: string | undefined): VocLocale | undefined {

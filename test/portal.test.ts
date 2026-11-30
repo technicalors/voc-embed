@@ -28,7 +28,7 @@ describe('mountVocPortal', () => {
 
     expect(getSession).toHaveBeenCalledWith({ refresh: false })
     expect(frame.getAttribute('src')).toBe(`${PORTAL_ORIGIN}/portal/tickets?client=vk_obee_1`)
-    expect(frame.getAttribute('sandbox')).toBe('allow-scripts allow-same-origin allow-forms allow-popups allow-downloads')
+    expect(frame.getAttribute('sandbox')).toBe('allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads')
     expect(frame.getAttribute('allow')).toBe('clipboard-write')
     expect(frame.getAttribute('referrerpolicy')).toBe('strict-origin-when-cross-origin')
     expect(frame.style.height).toBe('600px')

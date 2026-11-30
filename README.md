@@ -14,7 +14,7 @@ Zero runtime dependencies. A Vue 3 component and composable ship in `@technicalo
 Until the package is published to npm, install the tarball attached to a GitHub Release:
 
 ```bash
-pnpm add https://github.com/technicalors/voc-embed/releases/download/v0.1.1/technicalors-voc-embed-0.1.1.tgz
+pnpm add https://github.com/technicalors/voc-embed/releases/download/v0.1.2/technicalors-voc-embed-0.1.2.tgz
 ```
 
 ## Vue usage
@@ -145,7 +145,7 @@ Every message carries `v: 1`.
 
 - Messages are accepted only when `event.source` is the portal iframe window **and** `event.origin` is the origin of `portal_url`. Everything else is ignored.
 - Messages are posted only to the portal origin, never to `*`.
-- The iframe is sandboxed with `allow-scripts allow-same-origin allow-forms allow-popups allow-downloads`, `allow="clipboard-write"` and `referrerpolicy="strict-origin-when-cross-origin"`.
+- The iframe is sandboxed with `allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads`, `allow="clipboard-write"` and `referrerpolicy="strict-origin-when-cross-origin"`.
 - `portal_url` must be `http(s)`, and routes must be absolute paths on the portal origin (`//host` and full URLs are refused).
 - The token lives in memory only, in this package and in the portal. Do not persist the session response.
 - VOC only allows framing from the client's `allowed_origins` (`Content-Security-Policy: frame-ancestors`).
